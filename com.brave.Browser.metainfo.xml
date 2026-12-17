@@ -4,8 +4,11 @@
   <id>com.brave.Browser</id>
   <launchable type="desktop-id">com.brave.Browser.desktop</launchable>
   <name>Brave</name>
+  <name xml:lang="fa">بریو</name>
   <developer_name>Brave Software</developer_name>
+  <developer_name xml:lang="fa">نرم‌افزار‌های بریو</developer_name>
   <summary>Fast Internet, AI, Adblock</summary>
+  <summary xml:lang="fa">اینترنت سریع، هوشواره، تبلیغ‌شکن</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MPL-2.0</project_license>
   <url type="homepage">https://brave.com</url>
@@ -28,10 +31,12 @@
     <screenshot type="default">
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/com.brave.Browser/refs/heads/master/media/welcome.png</image>
       <caption>Welcome page of Brave</caption>
+      <caption xml:lang="fa">صفحهٔ خوش‌آمد بریو</caption>
     </screenshot>
     <screenshot>
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/com.brave.Browser/refs/heads/master/media/new-tab.png</image>
       <caption>New tab page of Brave</caption>
+      <caption xml:lang="fa">صفحهٔ زبانهٔ جدید بریو</caption>
     </screenshot>
   </screenshots>
   <releases>
@@ -344,5 +349,8 @@
     <keyword>fast internet</keyword>
     <keyword>ad blocker</keyword>
     <keyword>privacy browser</keyword>
+    <keyword xml:lang="fa">اینترنت سریع</keyword>
+    <keyword xml:lang="fa">تبلیغ‌شکن</keyword>
+    <keyword xml:lang="fa">مرورگر محرمانه</keyword>
   </keywords>
 </component>
