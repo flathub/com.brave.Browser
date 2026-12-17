@@ -110,13 +110,13 @@ modules:
       - install -Dm 644 -t /app/share/metainfo com.brave.Browser.metainfo.xml
     sources:
       - type: file
-        url: https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta-1.102.66-linux-amd64.zip
-        sha256: 988bac88cd3b37695bb519f1899a1aee3c37f3ebf37565e14fc18ced8c50eb71
+        url: https://github.com/brave/brave-browser/releases/download/v1.102.71/brave-browser-beta-1.102.71-linux-amd64.zip
+        sha256: 994265cc63de122deed69fd2f079cab8d68ec9fc76dcc1c69bb7b38322a4c8b5
         dest-filename: brave.zip
         only-arches: [x86_64]
       - type: file
-        url: https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta-1.102.66-linux-arm64.zip
-        sha256: 65e34f102319ec2ac2d57e640ccef6b3cd02fd8d9a6d65c458a53ec6e8e8b64b
+        url: https://github.com/brave/brave-browser/releases/download/v1.102.71/brave-browser-beta-1.102.71-linux-arm64.zip
+        sha256: 5b8df8bab973314fa61cb5083dac17b157d45b4d842ad42479e4e514e1913ab1
         dest-filename: brave.zip
         only-arches: [aarch64]
       - type: file
