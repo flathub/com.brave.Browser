@@ -4,8 +4,11 @@
   <id>com.brave.Browser</id>
   <launchable type="desktop-id">com.brave.Browser.desktop</launchable>
   <name>Brave</name>
+  <name xml:lang="uz">Brave</name>
   <developer_name>Brave Software</developer_name>
+  <developer_name xml:lang="uz">Brave Software</developer_name>
   <summary>Fast Internet, AI, Adblock</summary>
+  <summary xml:lang="uz">Tezkor internet, sunʼiy intellekt, reklamalarni bloklaş</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MPL-2.0</project_license>
   <url type="homepage">https://brave.com</url>
@@ -17,8 +20,10 @@
     <p>Brave is on a mission to fix the web by giving users a safer, faster and better browsing
       experience while growing support for content creators through a new attention-based ecosystem
       of rewards.</p>
+    <p xml:lang="uz">Brave’ning maqsadi — foydalanuvçilarga internetdan xavfsizroq, tezroq va sifatliroq foydalaniş imkoniyatini beriş hamda e’tiborga asoslangan yangi mukofotlaş ekotizimi orqali kontent yaratuvçilarni qöllab-quvvatlaş oraqli butun veb olamini yaxşilaşdir.</p>
     <p>Browse faster by blocking ads and trackers that violate your privacy and cost you time and
       money.</p>
+    <p xml:lang="uz">Maxfiyligingizni buzadigan hamda vaqtingiz va pulingizni behuda sarflaydigan reklama va trekerlarni bloklab, internetdan tezroq foydalaning.</p>
   </description>
   <branding>
     <color type="primary" scheme_preference="light">#bd7277</color>
@@ -28,10 +33,12 @@
     <screenshot type="default">
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/com.brave.Browser/refs/heads/master/media/welcome.png</image>
       <caption>Welcome page of Brave</caption>
+      <caption xml:lang="uz">Braveʼning “Xuş kelibsiz” sahifasi</caption>
     </screenshot>
     <screenshot>
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/com.brave.Browser/refs/heads/master/media/new-tab.png</image>
       <caption>New tab page of Brave</caption>
+      <caption xml:lang="uz">Braveʼning yangi varaq sahifasi</caption>
     </screenshot>
   </screenshots>
   <releases>
@@ -345,5 +352,8 @@
     <keyword>fast internet</keyword>
     <keyword>ad blocker</keyword>
     <keyword>privacy browser</keyword>
+    <keyword xml:lang="uz">internet</keyword>
+    <keyword xml:lang="uz">brauzer</keyword>
+    <keyword xml:lang="uz">maxfiy</keyword>
   </keywords>
 </component>
